@@ -27,7 +27,7 @@
         "@didvault/sdk": "../sdk",
         "bcrypt": "6.0.0",
         "ansi-colors": "4.1.1",
-        "axios": "1.12.0",
+        "axios": "1.15.2",
         "date-fns": "2.22.1",
         "dotenv": "16.0.0",
         "fs-extra": "10.0.0",
